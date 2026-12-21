@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "A tiny connected sensing lab."
 readme = "README.md"
 authors = [{ name = "George White", email = "stonehippo@gmail.com" }]
+requires-python = ">=3.15"
 dependencies = [
     "click >= 8.1.8",
     "Adafruit-Blinka >= 8.50.0",
