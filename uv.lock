@@ -1,0 +1,326 @@
+version = 1
+revision = 5
+requires-python = ">=3.15"
+
+[[package]]
+name = "adafruit-blinka"
+version = "10.6.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "adafruit-circuitpython-typing" },
+    { name = "adafruit-platformdetect" },
+    { name = "adafruit-pureio" },
+    { name = "binho-host-adapter" },
+    { name = "packaging" },
+    { name = "pyftdi" },
+    { name = "sysv-ipc", marker = "platform_machine != 'mips' and sys_platform == 'linux'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/57/38/be6baa6fa86d61fc6a5a1752baf781c9fd7255157be7cf1e206e5685ce2d/adafruit_blinka-10.6.0.tar.gz", hash = "sha256:9e60c78333deaa44774346d448129e9e58039050cc26cc5b2efb8a1145353e88", size = 1101721, upload-time = "2026-12-21T20:24:59.145Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6c/d6/4bec8939bfcca290cf1bc7ea9b5ad19c2dafe02f6e1f69ddaec4811af1cc/adafruit_blinka-10.6.0-py3-none-any.whl", hash = "sha256:433568ef6a8741cb6cd343d1012be0f8f666bef8122e236a2432982586ba7bc0", size = 1101122, upload-time = "2026-12-21T20:24:57.975Z" },
+]
+
+[[package]]
+name = "adafruit-circuitpython-bme680"
+version = "3.7.16"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "adafruit-blinka" },
+    { name = "adafruit-circuitpython-busdevice" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/3a/fe/920bcb8672c675b5f4bd28732a5338bb7c3c981d72439493538d003169a8/adafruit_circuitpython_bme680-3.7.16.tar.gz", hash = "sha256:47534c2405b8e9556f981ca3d7908e422f942f871d5d447124f6b9dc0142a9a9", size = 31016, upload-time = "2026-04-23T20:54:42.597Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/cb/a9/906b9c8d1bd94fa92b33442c59bb3afdce0b6763ce0fbc73fbf269217408/adafruit_circuitpython_bme680-3.7.16-py3-none-any.whl", hash = "sha256:13e5c418ae891b97af9c8985c80ca0f967a99c970c78edd11599cfa070dd68c6", size = 10645, upload-time = "2026-04-23T20:54:41.412Z" },
+]
+
+[[package]]
+name = "adafruit-circuitpython-busdevice"
+version = "5.2.17"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "adafruit-blinka" },
+    { name = "adafruit-circuitpython-typing" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/40/c0/f789bfc16d2e7eed23171f264b961ceb25314ba92d733be5bd47a4ecb23e/adafruit_circuitpython_busdevice-5.2.17.tar.gz", hash = "sha256:01887ba0056d3635536f0bf1e580a2969c67fc2c4c7b42a4093bcf7a3308bc9b", size = 24423, upload-time = "2026-04-23T21:18:13.438Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/42/0d/66a4e0fbd7b35107f7dee04fed890f77b83d1da9dd1f7474af2ed21700ea/adafruit_circuitpython_busdevice-5.2.17-py3-none-any.whl", hash = "sha256:5a834fbe0b88b07d20494bec566815da154aa4b1b668e2e665277b34b3578e44", size = 7494, upload-time = "2026-04-23T21:18:12.284Z" },
+]
+
+[[package]]
+name = "adafruit-circuitpython-connectionmanager"
+version = "3.1.8"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "adafruit-blinka" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/a0/29/1653838bc0e5c6119fa2b03edb58b592a2475e7cf99810064a99e5eb8994/adafruit_circuitpython_connectionmanager-3.1.8.tar.gz", hash = "sha256:ce7436d62ac26312fbd2fc7d8f70ab0582a7c7807d7033ae5bd5cb53e4f66f3b", size = 33828, upload-time = "2026-04-23T21:18:42.138Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e4/43/929d17e5dbe0773e3a3c728b12cf1a777ada32639764b09365a1b56703c0/adafruit_circuitpython_connectionmanager-3.1.8-py3-none-any.whl", hash = "sha256:f93e27874a840f728b5cdbb1bcf0aee4e75ed1c0ba46b4562606ac3ac3ea2cca", size = 7755, upload-time = "2026-04-23T21:18:40.984Z" },
+]
+
+[[package]]
+name = "adafruit-circuitpython-lis3mdl"
+version = "1.2.8"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "adafruit-blinka" },
+    { name = "adafruit-circuitpython-busdevice" },
+    { name = "adafruit-circuitpython-register" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/b4/3c/eb1bcaa675277cb55d9395195eba7e8836cd74a7dd5721ad59c49650d03a/adafruit_circuitpython_lis3mdl-1.2.8.tar.gz", hash = "sha256:e4ba8dbf93c0763279090584d36b80361e95ee92ea97c473ade8282c2e81bb94", size = 26748, upload-time = "2026-04-23T20:59:12.726Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f5/97/412b4f2d1f091a817a26ae0d292c337accd4266fb36c93498111a0df4e44/adafruit_circuitpython_lis3mdl-1.2.8-py3-none-any.whl", hash = "sha256:26652b0871392cddb74626834f2c35c4d62dbe1f3ad55d6de915433c376a2f01", size = 6879, upload-time = "2026-04-23T20:59:11.847Z" },
+]
+
+[[package]]
+name = "adafruit-circuitpython-lsm6ds"
+version = "4.6.3"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "adafruit-blinka" },
+    { name = "adafruit-circuitpython-busdevice" },
+    { name = "adafruit-circuitpython-register" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/43/45/e84a63586df1ffdac4e6f6484beb781a364138a5b455d538dacb4d4880f9/adafruit_circuitpython_lsm6ds-4.6.3.tar.gz", hash = "sha256:ade09692bac623b396493be26673c2730c43874099a8e34ef5108c11b0458eb9", size = 29764, upload-time = "2026-04-23T20:59:31.967Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/26/1b/1c385b5dfefe8a95e51c85de0b888bc8ed4175fd1e7c20e10a069fe384ff/adafruit_circuitpython_lsm6ds-4.6.3-py3-none-any.whl", hash = "sha256:079351c8ef3ce9a375ad617664a59aad276a16c3891844d7ee30f9583147d6b2", size = 13939, upload-time = "2026-04-23T20:59:30.958Z" },
+]
+
+[[package]]
+name = "adafruit-circuitpython-register"
+version = "1.13.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "adafruit-blinka" },
+    { name = "adafruit-circuitpython-busdevice" },
+    { name = "adafruit-circuitpython-typing" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/26/26/ac659688adac5fcb9fa576efad372defc04b90f197147b2f838ada92b4cf/adafruit_circuitpython_register-1.13.0.tar.gz", hash = "sha256:c47e157157076ad85476ef4b2681e135b374f1dd316461dc37859052149fcfa8", size = 32912, upload-time = "2026-09-08T16:56:56.157Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d1/a0/9cf4fcfbe0ab7b62bf010f0f005f626df5b35dc98f8d6871e2ad15f50c87/adafruit_circuitpython_register-1.13.0-py3-none-any.whl", hash = "sha256:fba55bf5d2cde3af77b7a8f9d7d97a6dc08697cff0d5977edadf83b90745066d", size = 21349, upload-time = "2026-09-08T16:56:54.844Z" },
+]
+
+[[package]]
+name = "adafruit-circuitpython-requests"
+version = "4.1.18"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "adafruit-blinka" },
+    { name = "adafruit-circuitpython-connectionmanager" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/1b/3b/a2ba5a1cb0b78c97b62d32828bebcacae7000c38f81472e33434e07188a0/adafruit_circuitpython_requests-4.1.18.tar.gz", hash = "sha256:0bee3ea5d9bc0b5e5dc326712a97524b739f57c2199ff2e966b37ec18b51f20b", size = 69456, upload-time = "2026-10-30T13:46:37.756Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a5/14/5b897516dacacd17455074eef54632c19fce78136b610c83f8f676a74a4c/adafruit_circuitpython_requests-4.1.18-py3-none-any.whl", hash = "sha256:83b63cfd25ec45bec6401dd1f5109d8e262749bd4d1e8ad6e61d5a4a4a7f6dd5", size = 11022, upload-time = "2026-10-30T13:46:36.701Z" },
+]
+
+[[package]]
+name = "adafruit-circuitpython-typing"
+version = "1.13.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "adafruit-blinka" },
+    { name = "adafruit-circuitpython-busdevice" },
+    { name = "adafruit-circuitpython-requests" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/9e/13/b66acdc7439bc8c03650d01d7f5a01f1a73d4a3cbde7e4d9ac8996dcb1b8/adafruit_circuitpython_typing-1.13.0.tar.gz", hash = "sha256:7a70f8f97d1273084397e854bbf9c254e1ae7e397f5473526e9bd6f56d8a4ea3", size = 26476, upload-time = "2026-10-20T20:58:37.007Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ea/36/405f36287611e587b3077e5f6f2d4f73fedac6d710907ceeec61abdc7c42/adafruit_circuitpython_typing-1.13.0-py3-none-any.whl", hash = "sha256:6bfb25ae818a81d569a0048a179815f5944b846edf8f3a2043a84622d8610434", size = 12161, upload-time = "2026-10-20T20:58:36.062Z" },
+]
+
+[[package]]
+name = "adafruit-circuitpython-veml7700"
+version = "2.2.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "adafruit-blinka" },
+    { name = "adafruit-circuitpython-busdevice" },
+    { name = "adafruit-circuitpython-register" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e5/67/1616d8db218a0edae22193aebdc0a30b4feee23258937ea1fadea0bf8dc6/adafruit_circuitpython_veml7700-2.2.2.tar.gz", hash = "sha256:ff2a965236456e4507e723924ba90cd701454e9bbf21c39c70f91744da81c767", size = 24952, upload-time = "2026-04-23T21:13:00.901Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/08/f5/643bca2a7c94885f973ebbfec6e175989dc584a0141246bd690a7591f7df/adafruit_circuitpython_veml7700-2.2.2-py3-none-any.whl", hash = "sha256:a80071ae4fd1f73dda2f68510c3e7f516dac21979978bb3c40f1b45a316530db", size = 6755, upload-time = "2026-04-23T21:13:00.008Z" },
+]
+
+[[package]]
+name = "adafruit-platformdetect"
+version = "3.91.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/0b/59/6270fb41aed9aa4b0dcee3304c00db940922ceca48c9c59c7904eed73495/adafruit_platformdetect-3.91.0.tar.gz", hash = "sha256:c9c3a6563d1cc64c33c2a4fb264b10c8752a8073c651d546d7daed0ea040dfe5", size = 55883, upload-time = "2026-11-23T20:14:57.472Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d5/0f/7b58ffac12c87f09448a43c6dbd516d2e2b98a1038b25f592f3743d429d4/adafruit_platformdetect-3.91.0-py3-none-any.whl", hash = "sha256:aef83ad4925214535d24ce42b3aa56e6ca58df9f8f5f0597c8637128dd113fd2", size = 28397, upload-time = "2026-11-23T20:14:56.584Z" },
+]
+
+[[package]]
+name = "adafruit-pureio"
+version = "1.1.13"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/d5/b5/d3cc91096a0a292e25f440b44cd8cf3810318591166290e70222729cd2d6/adafruit_pureio-1.1.13.tar.gz", hash = "sha256:95351c81a2ef7eb4d374d950ac70a5f5bf635a97659bb3a64ce8cf60045da987", size = 36070, upload-time = "2026-11-23T20:27:16.065Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/22/cd/ad5e9d490bdc233c14d3ebd1c485cc2125dcdf3455e8d522ce694e00cf2b/adafruit_pureio-1.1.13-py3-none-any.whl", hash = "sha256:61474ce21b67bc1fc2daca9b4e184f33e9cbe33e12dcbbe79c6c24519113bde0", size = 10934, upload-time = "2026-11-23T20:27:15.07Z" },
+]
+
+[[package]]
+name = "binho-host-adapter"
+version = "0.1.6"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pyserial" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/68/36/29b7b896e83e195fac6d64ccff95c0f24a18ee86e7437a22e60e0331d90a/binho-host-adapter-0.1.6.tar.gz", hash = "sha256:1e6da7a84e208c13b5f489066f05774bff1d593d0f5bf1ca149c2b8e83eae856", size = 10068, upload-time = "2020-06-04T19:38:11.789Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/7b/6b/0f13486003aea3eb349c2946b7ec9753e7558b78e35d22c938062a96959c/binho_host_adapter-0.1.6-py3-none-any.whl", hash = "sha256:f71ca176c1e2fc1a5dce128beb286da217555c6c7c805f2ed282a6f3507ec277", size = 10540, upload-time = "2020-06-04T19:38:10.612Z" },
+]
+
+[[package]]
+name = "hidapi"
+version = "0.16.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/c0/9a/ee9ba032dd4461652ed0e4b58db9da04a6747f79a5841a0c0fc5ae1def67/hidapi-0.16.0.tar.gz", hash = "sha256:b5c05863d2beacd47a859b2ea161852e5b7e08ef18430fe8f305ec5283132cdc", size = 210846, upload-time = "2026-12-07T14:02:17.45Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/98/8b/6c61df1ad671ddce1d9b78d593843bfcb15c5c7c237253ad27e200bff21d/hidapi-0.16.0-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:f94083d640ee445de0f30e02e144ee052537b920ae926510874137659cb75bb2", size = 76704, upload-time = "2026-12-07T14:04:51.493Z" },
+    { url = "https://files.pythonhosted.org/packages/3e/04/5a8fe812b47288e2450c8a5adc6863b8d28a70ccdc159f04090a89462160/hidapi-0.16.0-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:e5a08f2421add93cf6f109d4835983a2a776d56e3b2937ce96731686621ce43a", size = 76220, upload-time = "2026-12-07T14:04:52.349Z" },
+    { url = "https://files.pythonhosted.org/packages/a1/ba/62cddf2bd42adf53c178f6c403c40a708cf0f827dc79814a8ba08f7a057d/hidapi-0.16.0-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:c7dff0bf9640a3cb356d1ee2042edcdf86336b4cf78bd049e2d5e759c2d249f8", size = 1695520, upload-time = "2026-12-07T14:04:53.197Z" },
+    { url = "https://files.pythonhosted.org/packages/7d/c3/268b355058bc4e58611bad8d8c25c10cdf4161b869b4154f51776a0d46f9/hidapi-0.16.0-cp315-cp315-manylinux_2_28_i686.whl", hash = "sha256:40f3dad45ca77382a071e401f7b27914bd4faea2dc47dd947ce323abe277650d", size = 1740024, upload-time = "2026-12-07T14:04:54.316Z" },
+    { url = "https://files.pythonhosted.org/packages/73/bb/cba592875bb7d892ab469b16768b03d545a18ecc3c155700f193ff0d2675/hidapi-0.16.0-cp315-cp315-manylinux_2_28_x86_64.whl", hash = "sha256:c5b0cffe04425ce2970775926efce5aa4fa9e61f4615346513da3a09897f71d4", size = 1763864, upload-time = "2026-12-07T14:04:55.791Z" },
+    { url = "https://files.pythonhosted.org/packages/9d/13/913f803b6bf5bb2e0039529d6f7f355403d6185e432ab00d727fd0cca9b9/hidapi-0.16.0-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:911042bd43e5378172afb4e2e879e397d568f26dc81d0cfdbf5b45db14092a07", size = 775252, upload-time = "2026-12-07T14:04:56.949Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/97/c5162e2b774e359a8da7232d2a5ee5883bba5399dc8dde671d0d7104e294/hidapi-0.16.0-cp315-cp315-musllinux_1_2_i686.whl", hash = "sha256:16673f52c90c696a84444fd2ec5d941dae1b4fa92d064304aecbc0209aa30e2e", size = 736884, upload-time = "2026-12-07T14:04:57.989Z" },
+    { url = "https://files.pythonhosted.org/packages/3e/9c/c89c5670ac42fba04d6b11bd9a8ce230a2ab19b91ab6e2586de17aaf1c12/hidapi-0.16.0-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:b53ea0ae0c4d7cf23d8aa4e952cb91f253c5bea9db1310460534c65ac2232a8e", size = 779205, upload-time = "2026-12-07T14:04:59.238Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/65/5ca79542445fab71ad385aa0483dd0c78b7ed6e97552623b109740cac967/hidapi-0.16.0-cp315-cp315-win32.whl", hash = "sha256:321952fdba11fc81807889483120454249023fdfa080949ae5eeb7ecf171f3ac", size = 62392, upload-time = "2026-12-07T14:05:01.889Z" },
+    { url = "https://files.pythonhosted.org/packages/f5/ef/41c3fb499ab32206582faae139acac1eb5c9db63ebe18d094f5b356e980a/hidapi-0.16.0-cp315-cp315-win_amd64.whl", hash = "sha256:14c2b665e9269714bf58b630e3874817182a627f2079a08dd5fce1310dcc33b5", size = 68978, upload-time = "2026-12-07T14:05:00.264Z" },
+    { url = "https://files.pythonhosted.org/packages/a4/81/5b74e39700fb47047aa3aef933d6bf9062205a1ad83fac481d047edb2890/hidapi-0.16.0-cp315-cp315-win_arm64.whl", hash = "sha256:cd0170c685ca7015bb1057c1e172da027e6719ba0021aee35b5e05224a8b3c7e", size = 67259, upload-time = "2026-12-07T14:05:01.076Z" },
+    { url = "https://files.pythonhosted.org/packages/8a/e3/22cb7e1eba2e8b89cf17d9d6b9c9433131f2298e307c6efc85d44ce9b536/hidapi-0.16.0-cp315-cp315t-macosx_10_15_x86_64.whl", hash = "sha256:950ac3f6872ebb8b00e56c864b008a8cb3fa74984248606887d260d8ec9c3bd3", size = 77469, upload-time = "2026-12-07T14:05:02.735Z" },
+    { url = "https://files.pythonhosted.org/packages/5b/ed/3492487e33701c365ee414daa523413c9a891f57e91c5b38102650841ae1/hidapi-0.16.0-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:1330b7425f43b977f6642f3408a773b943b41fa6e0a25d041918932b09b70062", size = 78144, upload-time = "2026-12-07T14:05:03.578Z" },
+    { url = "https://files.pythonhosted.org/packages/05/b5/fdacaab5cf6a57838fe2d493f6bef7ccbb9ba1d9c94ae4ba7f2738fbb203/hidapi-0.16.0-cp315-cp315t-manylinux_2_28_aarch64.whl", hash = "sha256:2c8d5498bb78e6800c004c9672dd0a72a2c175f4439ea8baa9eb1a536579ee61", size = 1722004, upload-time = "2026-12-07T14:05:04.489Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/41/33c083b9b1d31a603bc03704f96c38ef8f5015f16394774263dc9c460a39/hidapi-0.16.0-cp315-cp315t-manylinux_2_28_i686.whl", hash = "sha256:4ede9e4b6368dcac3b75d635970e93701da9782012348b13e03249f00f8550d3", size = 1750395, upload-time = "2026-12-07T14:05:05.779Z" },
+    { url = "https://files.pythonhosted.org/packages/85/3c/318f8e0a804e1bff5fdd722b248e10e6c0579f69a1ba12bd5089b6eac0fd/hidapi-0.16.0-cp315-cp315t-manylinux_2_28_x86_64.whl", hash = "sha256:f28b64ca0903f080a764ab90539c514a04e5a8429c3a0020265f0fd8761ea956", size = 1777883, upload-time = "2026-12-07T14:05:07.125Z" },
+    { url = "https://files.pythonhosted.org/packages/76/c3/36710b41d6e0bc0a661fd902ca4d1f30c48a509f1391a6396c12eb4ab27d/hidapi-0.16.0-cp315-cp315t-musllinux_1_2_aarch64.whl", hash = "sha256:64a2c79242241ddaf5095475c8e8e431a2888d673888c91d0bdbf5144741bf61", size = 795381, upload-time = "2026-12-07T14:05:08.278Z" },
+    { url = "https://files.pythonhosted.org/packages/12/1e/165d56de737f1ca7a1be23be44ca95f92df46ce8b9bff0da2cb3bbf506f8/hidapi-0.16.0-cp315-cp315t-musllinux_1_2_i686.whl", hash = "sha256:099fdb7561a8f55852e6388922c8704404eee72c4c97639c554dfcddfab0e350", size = 749177, upload-time = "2026-12-07T14:05:09.336Z" },
+    { url = "https://files.pythonhosted.org/packages/a5/5a/04c397abc809f60ec07d5c9d8bc670e0e85871a8231561cd67734ed1ef0b/hidapi-0.16.0-cp315-cp315t-musllinux_1_2_x86_64.whl", hash = "sha256:b41ce46f905890868728131f1c38e5959fbe44fc2101d923661f86569111e2b3", size = 791993, upload-time = "2026-12-07T14:05:10.339Z" },
+    { url = "https://files.pythonhosted.org/packages/3d/e3/8510b7fd620b48a0dbadd2ae5f04328347c216f2fe81b7c9f09a7fe1fad1/hidapi-0.16.0-cp315-cp315t-win32.whl", hash = "sha256:78b110e81c97477bc41c2cd228ca516209f2cad8b422e98a6e71919dc50cbc90", size = 65333, upload-time = "2026-12-07T14:05:13.876Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/b1/8e316f4ee8489cc99416ecd68eae20c49fd848e549a7dc3652c0028eff16/hidapi-0.16.0-cp315-cp315t-win_amd64.whl", hash = "sha256:b43a7e26efaf59b0b6da55e756dc22ebfdecab888ce5b8d802f69e66ac7f59f7", size = 71833, upload-time = "2026-12-07T14:05:11.708Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/6b/308b21ae5496be0e28ee1526a7a1240976dee8fefcf9af6d81d036c5ddbd/hidapi-0.16.0-cp315-cp315t-win_arm64.whl", hash = "sha256:aa94bff912373c5d93c59641ad509888479773d7567eb58e7cc5c97e7caa9275", size = 69573, upload-time = "2026-12-07T14:05:13.053Z" },
+]
+
+[[package]]
+name = "markdown-it-py"
+version = "4.4.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "mdurl" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz", hash = "sha256:fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503", size = 266697, upload-time = "2026-12-16T14:30:19.294Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/18/9e/fe8e0e95757f448e97099819bdfcd0efeea28b85abb4944c13fa9165fe16/markdown_it_py-4.4.0-py3-none-any.whl", hash = "sha256:54aabf22be5c222fb6267aa11bed4c616658c7cee1ba0dc9bd87a1e3258395ad", size = 100181, upload-time = "2026-12-16T14:30:17.97Z" },
+]
+
+[[package]]
+name = "mdurl"
+version = "0.1.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/d6/54/cfe61301667036ec958cb99bd3efefba235e65cdeb9c84d24a8293ba1d90/mdurl-0.1.2.tar.gz", hash = "sha256:bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba", size = 8729, upload-time = "2022-08-14T12:40:10.846Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl", hash = "sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8", size = 9979, upload-time = "2022-08-14T12:40:09.779Z" },
+]
+
+[[package]]
+name = "packaging"
+version = "26.4"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz", hash = "sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a", size = 355877, upload-time = "2026-11-23T21:44:11.152Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl", hash = "sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2", size = 140049, upload-time = "2026-11-23T21:44:09.531Z" },
+]
+
+[[package]]
+name = "pyftdi"
+version = "0.57.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pyserial" },
+    { name = "pyusb" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/7b/de/260694fa63dab6629c6ba7c2315de64dbd766eb761198b61fba96cbe7ea4/pyftdi-0.57.2-py3-none-any.whl", hash = "sha256:dec3acdc262594d8b1850a6aee608b861c2973f90011faf5cccae3107d3c67a4", size = 146319, upload-time = "2026-06-02T16:14:37.818Z" },
+]
+
+[[package]]
+name = "pygments"
+version = "2.21.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz", hash = "sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c", size = 5005329, upload-time = "2026-08-17T08:02:48.824Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl", hash = "sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9", size = 1250147, upload-time = "2026-08-17T08:02:44.912Z" },
+]
+
+[[package]]
+name = "pyserial"
+version = "3.5"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/1e/7d/ae3f0a63f41e4d2f6cb66a5b57197850f919f59e558159a4dd3a818f5082/pyserial-3.5.tar.gz", hash = "sha256:3c77e014170dfffbd816e6ffc205e9842efb10be9f58ec16d3e8675b4925cddb", size = 159125, upload-time = "2020-11-23T03:59:15.045Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/07/bc/587a445451b253b285629263eb51c2d8e9bcea4fc97826266d186f96f558/pyserial-3.5-py2.py3-none-any.whl", hash = "sha256:c4451db6ba391ca6ca299fb3ec7bae67a5c55dde170964c7a14ceefec02f2cf0", size = 90585, upload-time = "2020-11-23T03:59:13.41Z" },
+]
+
+[[package]]
+name = "pyusb"
+version = "1.3.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/00/6b/ce3727395e52b7b76dfcf0c665e37d223b680b9becc60710d4bc08b7b7cb/pyusb-1.3.1.tar.gz", hash = "sha256:3af070b607467c1c164f49d5b0caabe8ac78dbed9298d703a8dbf9df4052d17e", size = 77281, upload-time = "2025-01-08T23:45:01.866Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/28/b8/27e6312e86408a44fe16bd28ee12dd98608b39f7e7e57884a24e8f29b573/pyusb-1.3.1-py3-none-any.whl", hash = "sha256:bf9b754557af4717fe80c2b07cc2b923a9151f5c08d17bdb5345dac09d6a0430", size = 58465, upload-time = "2025-01-08T23:45:00.029Z" },
+]
+
+[[package]]
+name = "rich"
+version = "15.0.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "markdown-it-py" },
+    { name = "pygments" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/c0/8f/0722ca900cc807c13a6a0c696dacf35430f72e0ec571c4275d2371fca3e9/rich-15.0.0.tar.gz", hash = "sha256:edd07a4824c6b40189fb7ac9bc4c52536e9780fbbfbddf6f1e2502c31b068c36", size = 230680, upload-time = "2026-04-12T08:24:00.75Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl", hash = "sha256:33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb", size = 310654, upload-time = "2026-04-12T08:24:02.83Z" },
+]
+
+[[package]]
+name = "sensorlab"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "adafruit-blinka" },
+    { name = "adafruit-circuitpython-bme680" },
+    { name = "adafruit-circuitpython-lis3mdl" },
+    { name = "adafruit-circuitpython-lsm6ds" },
+    { name = "adafruit-circuitpython-veml7700" },
+    { name = "hidapi" },
+    { name = "rich" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "adafruit-blinka", specifier = ">=10.6.0" },
+    { name = "adafruit-circuitpython-bme680", specifier = ">=3.7.16" },
+    { name = "adafruit-circuitpython-lis3mdl", specifier = ">=1.2.8" },
+    { name = "adafruit-circuitpython-lsm6ds", specifier = ">=4.6.3" },
+    { name = "adafruit-circuitpython-veml7700", specifier = ">=2.2.2" },
+    { name = "hidapi", specifier = ">=0.16.0" },
+    { name = "rich", specifier = ">=15.0.0" },
+]
+
+[[package]]
+name = "sysv-ipc"
+version = "1.2.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/f2/5e/59208c6dd05ebc6f46ce2023c4fc01ffe814a1967d21b35d312c7e6ffeae/sysv_ipc-1.2.0.tar.gz", hash = "sha256:ef96ab33bb62e4d14142f0be0524dcc0c3c70c96442df2fc773c67b7c7514199", size = 102810, upload-time = "2026-01-09T14:05:02.231Z" }
+
+[[package]]
+name = "typing-extensions"
+version = "4.16.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/f6/cc/6253133b5bb138fc3306cebfbda2c520f545d36b5be2c7255cc528bb45d6/typing_extensions-4.16.0.tar.gz", hash = "sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5", size = 113555, upload-time = "2026-07-02T08:40:05.92Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl", hash = "sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8", size = 45571, upload-time = "2026-07-02T08:40:04.659Z" },
+]
